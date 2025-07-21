@@ -1,8 +1,6 @@
 Thank you for catching that! Here’s the **entire “How to Contribute” wiki post in a single markdown code block**—fully formatted and ready for direct copy-paste into your GitHub Wiki.
 
----
 
-````markdown
 # How to Contribute
 
 ## Welcome
@@ -93,4 +91,3 @@ Whether you’re interested in critique, formalization, computational modeling, 
 ---
 
 Let me know if you want any section expanded, or additional onboarding details!
-```
